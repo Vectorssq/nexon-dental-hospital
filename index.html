@@ -1,0 +1,1324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nexon Dental Hospital — Complete Dental Solutions in Pune & Parbhani</title>
+<meta name="description" content="Nexon Dental Hospital offers complete dental solutions in Pune and Parbhani. Painless root canals, implants, braces, and advanced oral surgeries by Dr. Mohammad Tauheed Farooqui BDS MDS.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --teal: #0a6b5c;
+    --teal-light: #e8f5f2;
+    --teal-mid: #1d9e75;
+    --gold: #b8860b;
+    --gold-light: #fdf6e3;
+    --dark: #121c1a;
+    --text: #2a3a37;
+    --muted: #6b8078;
+    --border: #d4e6e1;
+    --white: #ffffff;
+    --bg: #f9fdfb;
+    --serif: 'Playfair Display', Georgia, serif;
+    --sans: 'DM Sans', system-ui, sans-serif;
+    --radius: 16px;
+    --shadow: 0 4px 32px rgba(10,107,92,0.10);
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    font-size: 16px;
+    overflow-x: hidden;
+  }
+
+  /* ─── HEADER ─── */
+  .topbar {
+    background: var(--teal);
+    color: #fff;
+    font-size: 13px;
+    padding: 8px 0;
+  }
+  .topbar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    gap: 28px;
+    align-items: center;
+    flex-wrap: wrap;
+  }
+  .topbar a { color: #c8ede6; text-decoration: none; }
+  .topbar span { color: #aad9cf; font-size: 11px; margin-right: 4px; }
+
+  nav {
+    background: var(--white);
+    border-bottom: 1px solid var(--border);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: 0 2px 16px rgba(10,107,92,0.07);
+  }
+  .nav-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 72px;
+  }
+  .logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    text-decoration: none;
+  }
+  .logo-icon {
+    width: 44px; height: 44px;
+    background: var(--teal);
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 22px;
+    color: #fff;
+  }
+  .logo-text { line-height: 1.2; }
+  .logo-text strong {
+    display: block;
+    font-family: var(--serif);
+    font-size: 18px;
+    color: var(--dark);
+    font-weight: 600;
+  }
+  .logo-text span {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 300;
+  }
+  .nav-links {
+    display: flex;
+    gap: 32px;
+    list-style: none;
+    align-items: center;
+  }
+  .nav-links a {
+    text-decoration: none;
+    color: var(--text);
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--teal); }
+  .nav-cta {
+    background: var(--teal);
+    color: #fff !important;
+    padding: 10px 22px;
+    border-radius: 50px;
+    font-size: 14px !important;
+    transition: background 0.2s, transform 0.15s !important;
+  }
+  .nav-cta:hover { background: #085044 !important; transform: translateY(-1px); }
+
+  .nav-hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+    padding: 6px;
+    background: none;
+    border: none;
+  }
+  .nav-hamburger span {
+    width: 24px; height: 2px;
+    background: var(--dark);
+    border-radius: 2px;
+    display: block;
+    transition: all 0.3s;
+  }
+
+  /* ─── HERO ─── */
+  .hero {
+    background: linear-gradient(135deg, #e8f5f2 0%, #f0faf7 50%, #e4f4ee 100%);
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -80px; right: -80px;
+    width: 500px; height: 500px;
+    background: radial-gradient(circle, rgba(10,107,92,0.08) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero::after {
+    content: '';
+    position: absolute;
+    bottom: -100px; left: -60px;
+    width: 400px; height: 400px;
+    background: radial-gradient(circle, rgba(184,134,11,0.06) 0%, transparent 70%);
+    border-radius: 50%;
+  }
+  .hero-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 24px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+  }
+  .hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: #fff;
+    border: 1px solid var(--border);
+    border-radius: 50px;
+    padding: 6px 16px 6px 8px;
+    font-size: 13px;
+    color: var(--teal);
+    font-weight: 500;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(10,107,92,0.08);
+  }
+  .hero-badge-dot {
+    width: 8px; height: 8px;
+    background: var(--teal-mid);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+  @keyframes pulse {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.6; transform: scale(0.8); }
+  }
+  .hero h1 {
+    font-family: var(--serif);
+    font-size: clamp(2.2rem, 4vw, 3.2rem);
+    line-height: 1.2;
+    color: var(--dark);
+    margin-bottom: 20px;
+  }
+  .hero h1 em {
+    color: var(--teal);
+    font-style: italic;
+  }
+  .hero p {
+    font-size: 17px;
+    color: var(--muted);
+    max-width: 480px;
+    margin-bottom: 36px;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+  .hero-btns {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+  }
+  .btn-primary {
+    background: var(--teal);
+    color: #fff;
+    padding: 14px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    box-shadow: 0 4px 16px rgba(10,107,92,0.25);
+  }
+  .btn-primary:hover { background: #085044; transform: translateY(-2px); box-shadow: 0 8px 24px rgba(10,107,92,0.3); }
+  .btn-outline {
+    background: transparent;
+    color: var(--teal);
+    padding: 14px 32px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 15px;
+    border: 1.5px solid var(--teal);
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.2s;
+  }
+  .btn-outline:hover { background: var(--teal-light); }
+  .hero-stats {
+    display: flex;
+    gap: 32px;
+    margin-top: 48px;
+    padding-top: 32px;
+    border-top: 1px solid var(--border);
+  }
+  .hero-stat-num {
+    font-family: var(--serif);
+    font-size: 28px;
+    color: var(--dark);
+    font-weight: 600;
+  }
+  .hero-stat-label {
+    font-size: 12px;
+    color: var(--muted);
+    font-weight: 400;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .hero-visual {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  .hero-img-main {
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .hero-img-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+  }
+  .hero-img-row img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .hero-float-card {
+    position: absolute;
+    right: 24px; bottom: 40px;
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    box-shadow: 0 8px 32px rgba(10,107,92,0.15);
+    font-size: 13px;
+    z-index: 2;
+  }
+
+  /* ─── SECTIONS ─── */
+  section { padding: 88px 0; }
+  .container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+
+  .section-tag {
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--teal);
+    font-weight: 500;
+    margin-bottom: 12px;
+    display: block;
+  }
+  .section-title {
+    font-family: var(--serif);
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    color: var(--dark);
+    line-height: 1.25;
+    margin-bottom: 16px;
+  }
+  .section-desc {
+    font-size: 16px;
+    color: var(--muted);
+    max-width: 540px;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+  .section-head { margin-bottom: 52px; }
+  .section-head.center { text-align: center; }
+  .section-head.center .section-desc { margin: 0 auto; }
+
+  /* ─── ABOUT ─── */
+  .about { background: #fff; }
+  .about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 72px;
+    align-items: center;
+  }
+  .about-imgs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    position: relative;
+  }
+  .about-img-big {
+    grid-column: 1 / -1;
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .about-img-sm {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: var(--radius);
+    box-shadow: var(--shadow);
+  }
+  .about-accent {
+    border-radius: var(--radius);
+    overflow: hidden;
+    height: 180px;
+    background: #fff;
+  }
+  .about-accent img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .about-checks { list-style: none; margin: 24px 0; }
+  .about-checks li {
+    display: flex;
+    gap: 12px;
+    padding: 8px 0;
+    font-size: 15px;
+    color: var(--text);
+  }
+  .check-icon {
+    width: 22px; height: 22px;
+    background: var(--teal-light);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: var(--teal);
+    font-size: 12px;
+    margin-top: 2px;
+  }
+
+  /* ─── SERVICES ─── */
+  .services { background: var(--bg); }
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+  .service-card {
+    background: #fff;
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    border: 1px solid var(--border);
+    transition: transform 0.25s, box-shadow 0.25s;
+    cursor: default;
+  }
+  .service-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 16px 40px rgba(10,107,92,0.12);
+    border-color: #b0d9cf;
+  }
+  .service-icon {
+    width: 52px; height: 52px;
+    background: var(--teal-light);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+  .service-card h3 {
+    font-family: var(--serif);
+    font-size: 18px;
+    color: var(--dark);
+    margin-bottom: 10px;
+    font-weight: 600;
+  }
+  .service-card p { font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+  /* ─── GALLERY ─── */
+  .gallery { background: #fff; }
+  .gallery-slider { overflow: hidden; margin-top: 32px; }
+  .gallery-track {
+    display: flex;
+    transition: transform 0.45s ease;
+    gap: 20px;
+  }
+  .gallery-group {
+    min-width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+  .gallery-thumb {
+    border-radius: var(--radius);
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    min-height: 220px;
+    background: #f9fdfb;
+  }
+  .gallery-thumb img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .gallery-dots {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 28px;
+  }
+  .gallery-dot {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: none;
+    background: #d1d9d6;
+    cursor: pointer;
+    transition: background 0.2s;
+  }
+  .gallery-dot.active,
+  .gallery-dot:hover { background: var(--teal); }
+
+  @media (max-width: 900px) {
+    .gallery-group { grid-template-columns: repeat(2, 1fr); }
+  }
+  @media (max-width: 600px) {
+    .gallery-slider { margin-top: 24px; }
+    .gallery-group { grid-template-columns: 1fr; }
+  }
+
+  /* ─── DOCTOR ─── */
+  .doctor { background: var(--dark); color: #fff; }
+  .doctor-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.6fr;
+    gap: 72px;
+    align-items: center;
+  }
+  .doctor-img-wrap {
+    position: relative;
+  }
+  .doctor-img {
+    width: 100%;
+    height: 460px;
+    object-fit: cover;
+    object-position: top center;
+    border-radius: var(--radius);
+  }
+  .doctor-tag {
+    position: absolute;
+    bottom: 24px;
+    left: 24px;
+    background: var(--teal);
+    color: #fff;
+    border-radius: 10px;
+    padding: 12px 18px;
+    font-size: 13px;
+  }
+  .doctor-tag strong { display: block; font-size: 16px; font-family: var(--serif); }
+  .doctor .section-title { color: #fff; }
+  .doctor .section-tag { color: #6de0c2; }
+  .doctor .section-desc { color: rgba(255,255,255,0.65); max-width: 100%; }
+  .doctor-qual {
+    display: flex;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin: 28px 0;
+  }
+  .doctor-qual span {
+    background: rgba(255,255,255,0.1);
+    color: #fff;
+    padding: 8px 18px;
+    border-radius: 50px;
+    font-size: 14px;
+    border: 1px solid rgba(255,255,255,0.15);
+  }
+  .doctor-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-top: 32px;
+  }
+  .doctor-feat {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 18px;
+  }
+  .doctor-feat-icon { font-size: 22px; margin-bottom: 8px; }
+  .doctor-feat-title { font-size: 14px; font-weight: 500; color: #fff; }
+  .doctor-feat-desc { font-size: 12px; color: rgba(255,255,255,0.5); margin-top: 2px; }
+
+  /* ─── LOCATIONS ─── */
+  .locations { background: #fff; }
+  .locations-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+  }
+  .location-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    overflow: hidden;
+    transition: box-shadow 0.2s;
+  }
+  .location-card:hover { box-shadow: var(--shadow); }
+  .location-header {
+    background: var(--teal);
+    color: #fff;
+    padding: 24px 28px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .location-icon {
+    width: 42px; height: 42px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    flex-shrink: 0;
+  }
+  .location-header h3 { font-family: var(--serif); font-size: 20px; font-weight: 600; }
+  .location-header span { font-size: 12px; opacity: 0.75; }
+  .location-body { padding: 28px; }
+  .location-row {
+    display: flex;
+    gap: 12px;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 14px;
+    color: var(--text);
+    align-items: flex-start;
+  }
+  .location-row:last-child { border-bottom: none; padding-bottom: 0; }
+  .location-row-icon { color: var(--teal); flex-shrink: 0; margin-top: 2px; font-size: 15px; }
+  .location-actions {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+  }
+  .btn-teal-sm {
+    background: var(--teal);
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.2s;
+  }
+  .btn-teal-sm:hover { background: #085044; }
+  .btn-wa {
+    background: #25d366;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.2s;
+  }
+  .btn-wa:hover { background: #128c7e; }
+
+  /* ─── HOURS ─── */
+  .hours-banner {
+    background: var(--teal-light);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+  }
+  .hours-banner .container {
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    padding-top: 36px;
+    padding-bottom: 36px;
+    flex-wrap: wrap;
+  }
+  .hours-item {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+  }
+  .hours-icon {
+    width: 44px; height: 44px;
+    background: var(--teal);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    color: #fff;
+    flex-shrink: 0;
+  }
+  .hours-label { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+  .hours-value { font-size: 15px; color: var(--dark); font-weight: 500; }
+
+  /* ─── CTA ─── */
+  .cta-section {
+    background: linear-gradient(135deg, var(--teal) 0%, #0d7a6a 100%);
+    color: #fff;
+    text-align: center;
+    padding: 88px 0;
+  }
+  .cta-section h2 {
+    font-family: var(--serif);
+    font-size: clamp(1.8rem, 3vw, 2.8rem);
+    margin-bottom: 16px;
+  }
+  .cta-section p { opacity: 0.8; font-size: 17px; font-weight: 300; margin-bottom: 36px; }
+  .btn-white {
+    background: #fff;
+    color: var(--teal);
+    padding: 16px 40px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 16px;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  }
+  .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 28px rgba(0,0,0,0.2); }
+
+  /* ─── FOOTER ─── */
+  footer {
+    background: var(--dark);
+    color: rgba(255,255,255,0.7);
+    padding: 60px 0 32px;
+  }
+  .footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr 1.2fr;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    margin-bottom: 32px;
+  }
+  .footer-logo strong {
+    display: block;
+    font-family: var(--serif);
+    font-size: 20px;
+    color: #fff;
+    margin-bottom: 4px;
+  }
+  .footer-logo span { font-size: 13px; opacity: 0.5; }
+  .footer-desc { font-size: 14px; line-height: 1.7; margin-top: 14px; opacity: 0.6; }
+  footer h4 { color: #fff; font-size: 14px; font-weight: 500; margin-bottom: 16px; letter-spacing: 0.04em; }
+  footer ul { list-style: none; }
+  footer ul li { margin-bottom: 10px; font-size: 14px; }
+  footer ul li a { color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.2s; }
+  footer ul li a:hover { color: #6de0c2; }
+  .footer-contact li { display: flex; gap: 10px; align-items: flex-start; }
+  .footer-contact .fc-icon { color: #6de0c2; flex-shrink: 0; margin-top: 2px; }
+  .footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 13px;
+    color: rgba(255,255,255,0.35);
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+  .social-links { display: flex; gap: 10px; }
+  .social-link {
+    width: 36px; height: 36px;
+    background: rgba(255,255,255,0.08);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: rgba(255,255,255,0.6);
+    text-decoration: none;
+    font-size: 14px;
+    transition: background 0.2s, color 0.2s;
+  }
+  .social-link:hover { background: var(--teal-mid); color: #fff; }
+
+  /* ─── WHATSAPP FLOAT ─── */
+  .wa-float {
+    position: fixed;
+    bottom: 28px;
+    right: 28px;
+    z-index: 999;
+    background: #25d366;
+    width: 60px; height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+    animation: wa-bounce 3s ease-in-out infinite;
+  }
+  .wa-float:hover { transform: scale(1.1); box-shadow: 0 8px 28px rgba(37,211,102,0.5); }
+  @keyframes wa-bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+  }
+  .wa-float svg { width: 28px; height: 28px; }
+
+  /* ─── RESPONSIVE ─── */
+  @media (max-width: 900px) {
+    .hero-inner { grid-template-columns: 1fr; gap: 40px; }
+    .hero-visual { order: -1; }
+    .hero-img-main { height: 260px; }
+    .hero-img-row img { height: 130px; }
+    .about-grid { grid-template-columns: 1fr; gap: 40px; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .doctor-grid { grid-template-columns: 1fr; gap: 40px; }
+    .locations-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+    .nav-links.open {
+      display: flex;
+      flex-direction: column;
+      position: absolute;
+      top: 72px;
+      left: 0; right: 0;
+      background: #fff;
+      padding: 20px 24px;
+      gap: 16px;
+      border-bottom: 1px solid var(--border);
+      box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+    }
+  }
+  @media (max-width: 600px) {
+    section { padding: 60px 0; }
+    .services-grid { grid-template-columns: 1fr; }
+    .hero { min-height: auto; }
+    .hero-inner { padding: 60px 20px; }
+    .hero-stats { flex-wrap: wrap; gap: 20px; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .doctor-features { grid-template-columns: 1fr; }
+    .hours-banner .container { flex-direction: column; align-items: flex-start; gap: 24px; }
+  }
+</style>
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="topbar">
+  <div class="topbar-inner">
+    <div><span>📍</span> Pune & Parbhani, Maharashtra</div>
+    <div><span>✉</span> <a href="mailto:nexondentalclinic@gmail.com">nexondentalclinic@gmail.com</a></div>
+    <div><span>📞</span> <a href="tel:9960151299">9960151299</a></div>
+  </div>
+</div>
+
+<!-- Navigation -->
+<nav>
+  <div class="nav-inner">
+    <a href="#" class="logo">
+      <div class="logo-icon">🦷</div>
+      <div class="logo-text">
+        <strong>Nexon Dental</strong>
+        <span>Hospital</span>
+      </div>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#doctor">Our Doctor</a></li>
+      <li><a href="#locations">Locations</a></li>
+      <li><a href="https://wa.me/919226770143" class="nav-cta" target="_blank" rel="noopener">Book Appointment</a></li>
+    </ul>
+    <button class="nav-hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <div class="hero-badge-dot"></div>
+        Now Accepting Patients — Pune & Parbhani
+      </div>
+      <h1>Your <em>Perfect Smile</em><br>Starts Here</h1>
+      <p>Complete dental care with modern technology and gentle expertise. From painless root canals to smile makeovers — we handle it all under one roof.</p>
+      <div class="hero-btns">
+        <a href="https://wa.me/919226770143" class="btn-primary" target="_blank" rel="noopener">
+          📅 Book Appointment
+        </a>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">2</div>
+          <div class="hero-stat-label">Clinic Locations</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">6+</div>
+          <div class="hero-stat-label">Specialisations</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">MDS</div>
+          <div class="hero-stat-label">Specialist Doctor</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img class="hero-img-main"
+        src="images/1.jpeg"
+        alt="Nexon Dental Clinic" loading="eager">
+      <div class="hero-img-row">
+        <img src="images/2.jpeg"
+          alt="Dental treatment" loading="lazy">
+        <img src="images/3.jpeg"
+          alt="Dental equipment" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Hours Banner -->
+<div class="hours-banner">
+  <div class="container">
+    <div class="hours-item">
+      <div class="hours-icon">🕙</div>
+      <div>
+        <div class="hours-label">Morning Hours</div>
+        <div class="hours-value">10:30 AM – 3:00 PM</div>
+      </div>
+    </div>
+    <div class="hours-item">
+      <div class="hours-icon">🌙</div>
+      <div>
+        <div class="hours-label">Evening Hours</div>
+        <div class="hours-value">5:30 PM – 10:00 PM</div>
+      </div>
+    </div>
+    <div class="hours-item">
+      <div class="hours-icon">📅</div>
+      <div>
+        <div class="hours-label">Days Open</div>
+        <div class="hours-value">Monday – Saturday</div>
+      </div>
+    </div>
+    <div class="hours-item" style="margin-left: auto;">
+      <a href="https://wa.me/919226770143" class="btn-primary" target="_blank" rel="noopener" style="white-space: nowrap;">
+        💬 WhatsApp Us
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- About -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-imgs">
+        <img class="about-img-big"
+          src="images/4.jpeg"
+          alt="Nexon Dental Hospital" loading="lazy">
+        <img class="about-img-sm"
+          src="images/6.jpeg"
+          alt="Modern dental equipment" loading="lazy">
+        <div class="about-accent">
+          <img src="images/5.jpg" alt="Cities served" loading="lazy">
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag">About Us</span>
+        <h2 class="section-title">Your Great Smile Begins with Nexon Dental Hospital</h2>
+        <p class="section-desc">Our young and energetic specialist combines deep expertise, compassion, and modern technology to deliver painless, high-quality dental care for patients of all ages in Pune and Parbhani.</p>
+        <ul class="about-checks">
+          <li>
+            <div class="check-icon">✓</div>
+            <span>Modern equipment & painless treatment techniques</span>
+          </li>
+          <li>
+            <div class="check-icon">✓</div>
+            <span>Comprehensive care — from routine checkups to complex surgeries</span>
+          </li>
+          <li>
+            <div class="check-icon">✓</div>
+            <span>Child-friendly environment for pediatric patients</span>
+          </li>
+          <li>
+            <div class="check-icon">✓</div>
+            <span>Two convenient clinic locations in Maharashtra</span>
+          </li>
+        </ul>
+        <a href="https://wa.me/919226770143" class="btn-primary" target="_blank" rel="noopener">Contact Us Today</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head center">
+      <span class="section-tag">What We Offer</span>
+      <h2 class="section-title">Complete Dental Solutions</h2>
+      <p class="section-desc">From routine cleanings to advanced oral surgery, we provide comprehensive dental care under one roof.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">💉</div>
+        <h3>Pain Management Dentistry</h3>
+        <p>Painless root canals, extractions, silver/white fillings, and ultrasonic cleaning using the latest anesthesia techniques for a stress-free experience.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">😁</div>
+        <h3>Orthodontics & Smile Correction</h3>
+        <p>Braces and aligners with personalized treatment plans to straighten your teeth and improve your bite for a confident, well-aligned smile.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🦷</div>
+        <h3>Dental Implants & Prosthesis</h3>
+        <p>Crowns, bridges, dental implants, and dentures designed for durability, comfort, and natural appearance — replacing single teeth or full sets.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🩺</div>
+        <h3>Advanced Oral Surgeries</h3>
+        <p>Wisdom tooth removal, jaw fracture management, cyst treatment, and complex oral-maxillofacial procedures in a sterile, safe environment.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">👶</div>
+        <h3>Pediatric Dentistry</h3>
+        <p>Gentle, child-focused care including pulpectomy, cavity fillings, and space maintainers to guide proper tooth development in growing smiles.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🔬</div>
+        <h3>Intraoral Lesions & Soft Tissue</h3>
+        <p>Diagnosis and management of oral soft tissue problems — tongue ulcers, mucosal ulcers, and intraoral lesions for faster relief and better health.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Gallery -->
+<section class="gallery" id="gallery">
+  <div class="container">
+    <div class="section-head center">
+      <span class="section-tag">Gallery</span>
+      <h2 class="section-title">Clinic Spaces & Patient Care</h2>
+      <p class="section-desc">Browse our treatment rooms, comfort spaces, and modern clinic environment.</p>
+    </div>
+    <div class="gallery-slider">
+      <div class="gallery-track">
+        <div class="gallery-group">
+          <div class="gallery-thumb"><img src="images/a.jpg" alt="Clinic image a" loading="lazy"></div>
+          <div class="gallery-thumb"><img src="images/b.jpg" alt="Clinic image b" loading="lazy"></div>
+          <div class="gallery-thumb"><img src="images/c.jpg" alt="Clinic image c" loading="lazy"></div>
+        </div>
+        <div class="gallery-group">
+          <div class="gallery-thumb"><img src="images/d.jpg" alt="Clinic image d" loading="lazy"></div>
+          <div class="gallery-thumb"><img src="images/e.jpg" alt="Clinic image e" loading="lazy"></div>
+          <div class="gallery-thumb"><img src="images/f.jpg" alt="Clinic image f" loading="lazy"></div>
+        </div>
+      </div>
+    </div>
+    <div class="gallery-dots">
+      <button class="gallery-dot active" type="button" aria-label="Slide 1" data-index="0"></button>
+      <button class="gallery-dot" type="button" aria-label="Slide 2" data-index="1"></button>
+    </div>
+  </div>
+</section>
+
+<!-- Doctor -->
+<section class="doctor" id="doctor">
+  <div class="container">
+    <div class="doctor-grid">
+      <div class="doctor-img-wrap">
+        <img class="doctor-img"
+          src="images/6.jpeg"
+          alt="Dr. Mohammad Tauheed Farooqui" loading="lazy">
+        <div class="doctor-tag">
+          <strong>Dr. M. T. Farooqui</strong>
+          BDS, MDS — Oral & Maxillofacial Surgeon
+        </div>
+      </div>
+      <div class="doctor-info">
+        <span class="section-tag">Meet Your Doctor</span>
+        <h2 class="section-title">Specialist Care You Can Trust</h2>
+        <p class="section-desc">Dr. Mohammad Tauheed Farooqui brings advanced surgical training and a compassionate approach to every patient, making dental visits comfortable and results exceptional.</p>
+        <div class="doctor-qual">
+          <span>BDS</span>
+          <span>MDS</span>
+          <span>Oral & Maxillofacial Surgery</span>
+          <span>Pune & Parbhani</span>
+        </div>
+        <div class="doctor-features">
+          <div class="doctor-feat">
+            <div class="doctor-feat-icon">🔬</div>
+            <div class="doctor-feat-title">Modern Technology</div>
+            <div class="doctor-feat-desc">Latest equipment for precision care</div>
+          </div>
+          <div class="doctor-feat">
+            <div class="doctor-feat-icon">💊</div>
+            <div class="doctor-feat-title">Painless Approach</div>
+            <div class="doctor-feat-desc">Advanced anesthesia techniques</div>
+          </div>
+          <div class="doctor-feat">
+            <div class="doctor-feat-icon">👨‍👩‍👧</div>
+            <div class="doctor-feat-title">All Ages Welcome</div>
+            <div class="doctor-feat-desc">Children to elderly patients</div>
+          </div>
+          <div class="doctor-feat">
+            <div class="doctor-feat-icon">📍</div>
+            <div class="doctor-feat-title">Two Locations</div>
+            <div class="doctor-feat-desc">Pune & Parbhani clinics</div>
+          </div>
+        </div>
+        <div style="margin-top: 32px;">
+          <a href="https://wa.me/919226770143" class="btn-primary" target="_blank" rel="noopener">
+            📅 Book a Consultation
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Locations -->
+<section class="locations" id="locations">
+  <div class="container">
+    <div class="section-head center">
+      <span class="section-tag">Find Us</span>
+      <h2 class="section-title">Our Clinic Locations</h2>
+      <p class="section-desc">Two convenient locations across Maharashtra to serve you better.</p>
+    </div>
+    <div class="locations-grid">
+      <!-- Pune -->
+      <div class="location-card">
+        <div class="location-header">
+          <div class="location-icon">🏥</div>
+          <div>
+            <h3>Pune Clinic</h3>
+            <span>Kondhwa, Pune — 411 048</span>
+          </div>
+        </div>
+        <div class="location-body">
+          <div class="location-row">
+            <span class="location-row-icon">📍</span>
+            <span>Shop No. 3, RNR Homes, Mitha Nagar Lane-7, Western Bakery Road, Kondhwa, Pune 411-048</span>
+          </div>
+          <div class="location-row">
+            <span class="location-row-icon">📞</span>
+            <span><a href="tel:9226770143" style="color: var(--teal); text-decoration: none;">9226770143</a></span>
+          </div>
+          <div class="location-row">
+            <span class="location-row-icon">🕙</span>
+            <div>
+              <div>Morning: 10:30 AM – 3:00 PM</div>
+              <div>Evening: 5:30 PM – 10:00 PM</div>
+            </div>
+          </div>
+          <div class="location-row">
+            <span class="location-row-icon">📅</span>
+            <span>Monday – Saturday</span>
+          </div>
+          <div class="location-actions">
+            <a href="https://maps.app.goo.gl/CroMZaxDaDNqjvLu8" class="btn-teal-sm" target="_blank" rel="noopener">
+              🗺 Get Directions
+            </a>
+            <a href="https://wa.me/919226770143" class="btn-wa" target="_blank" rel="noopener">
+              💬 WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+      <!-- Parbhani -->
+      <div class="location-card">
+        <div class="location-header" style="background: #0d7a6a;">
+          <div class="location-icon">🏥</div>
+          <div>
+            <h3>Parbhani Clinic</h3>
+            <span>Civil Hospital Road, Parbhani — 431 401</span>
+          </div>
+        </div>
+        <div class="location-body">
+          <div class="location-row">
+            <span class="location-row-icon">📍</span>
+            <span>Opposite Sharda College, Near Eidgah Ground, Civil Hospital Road, Parbhani 431-401</span>
+          </div>
+          <div class="location-row">
+            <span class="location-row-icon">📞</span>
+            <span><a href="tel:9960151299" style="color: var(--teal); text-decoration: none;">9960151299</a></span>
+          </div>
+          <div class="location-row">
+            <span class="location-row-icon">🕙</span>
+            <div>
+              <div>Morning: 10:30 AM – 3:00 PM</div>
+              <div>Evening: 5:30 PM – 10:00 PM</div>
+            </div>
+          </div>
+          <div class="location-row">
+            <span class="location-row-icon">📅</span>
+            <span>Monday – Saturday</span>
+          </div>
+          <div class="location-actions">
+            <a href="https://maps.app.goo.gl/4ouwKiTUw6ACjdGk9" class="btn-teal-sm" target="_blank" rel="noopener">
+              🗺 Get Directions
+            </a>
+            <a href="https://wa.me/919960151299" class="btn-wa" target="_blank" rel="noopener">
+              💬 WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+  <div class="container">
+    <h2>Ready for a Healthier Smile?</h2>
+    <p>Book your appointment today — it only takes a few seconds via WhatsApp.</p>
+    <a href="https://wa.me/919226770143" class="btn-white" target="_blank" rel="noopener">
+      💬 Book via WhatsApp
+    </a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-logo">
+          <strong>🦷 Nexon Dental Hospital</strong>
+          <span>We Provide Complete Dental Solutions</span>
+        </div>
+        <p class="footer-desc">Modern dental care with a gentle touch. Serving patients across Pune and Parbhani with expertise and compassion.</p>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Pain Management</a></li>
+          <li><a href="#services">Orthodontics</a></li>
+          <li><a href="#services">Dental Implants</a></li>
+          <li><a href="#services">Oral Surgery</a></li>
+          <li><a href="#services">Pediatric Care</a></li>
+          <li><a href="#services">Soft Tissue Care</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#doctor">Our Doctor</a></li>
+          <li><a href="#locations">Locations</a></li>
+          <li><a href="https://wa.me/919226770143" target="_blank" rel="noopener">Book Appointment</a></li>
+          <li><a href="https://www.instagram.com/nexon_dental_hospital/" target="_blank" rel="noopener">Instagram</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-contact">
+          <li>
+            <span class="fc-icon">📍</span>
+            <span>Pune &amp; Parbhani, Maharashtra, India</span>
+          </li>
+          <li>
+            <span class="fc-icon">📞</span>
+            <a href="tel:9226770143" style="color: rgba(255,255,255,0.6);">Pune: 9226770143</a>
+          </li>
+          <li>
+            <span class="fc-icon">📞</span>
+            <a href="tel:9960151299" style="color: rgba(255,255,255,0.6);">Parbhani: 9960151299</a>
+          </li>
+          <li>
+            <span class="fc-icon">✉</span>
+            <a href="mailto:nexondentalclinic@gmail.com" style="color: rgba(255,255,255,0.6);">nexondentalclinic@gmail.com</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Nexon Dental Hospital. All rights reserved.</span>
+      <div class="social-links">
+        <a href="https://www.instagram.com/nexon_dental_hospital/" class="social-link" target="_blank" rel="noopener" aria-label="Instagram">📷</a>
+        <a href="https://wa.me/919226770143" class="social-link" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+        <a href="mailto:nexondentalclinic@gmail.com" class="social-link" aria-label="Email">✉</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/919226770143" class="wa-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 32 32" fill="white" xmlns="http://www.w3.org/2000/svg">
+    <path d="M16 2C8.268 2 2 8.268 2 16c0 2.55.682 4.94 1.87 7L2 30l7.23-1.84A13.94 13.94 0 0016 30c7.732 0 14-6.268 14-14S23.732 2 16 2zm7.09 19.46c-.3.84-1.76 1.6-2.42 1.66-.62.05-1.22.28-4.1-.85-3.46-1.38-5.68-4.9-5.85-5.12-.17-.23-1.4-1.87-1.4-3.57 0-1.7.9-2.54 1.22-2.89.3-.33.66-.41.88-.41h.63c.2 0 .48-.08.74.57.28.68.94 2.3 1.02 2.47.08.17.13.37.03.6-.1.22-.15.37-.3.57-.15.2-.32.45-.46.6-.15.17-.3.35-.13.68.18.33.8 1.31 1.7 2.12 1.17 1.05 2.16 1.38 2.5 1.53.33.16.52.13.72-.08.2-.2.84-.98 1.06-1.31.22-.33.44-.28.74-.17.3.12 1.9.9 2.22 1.06.33.16.55.25.63.38.08.13.08.77-.22 1.6z"/>
+  </svg>
+</a>
+
+<script>
+  const hamburger = document.getElementById('hamburger');
+  const navLinks = document.getElementById('navLinks');
+  hamburger.addEventListener('click', () => {
+    navLinks.classList.toggle('open');
+  });
+  navLinks.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => navLinks.classList.remove('open'));
+  });
+
+  const galleryTrack = document.querySelector('.gallery-track');
+  const galleryDots = document.querySelectorAll('.gallery-dot');
+  if (galleryTrack && galleryDots.length) {
+    let galleryIndex = 0;
+    const updateGallery = () => {
+      galleryTrack.style.transform = `translateX(-${galleryIndex * 100}%)`;
+      galleryDots.forEach((dot, idx) => dot.classList.toggle('active', idx === galleryIndex));
+    };
+    galleryDots.forEach((dot, idx) => {
+      dot.addEventListener('click', () => {
+        galleryIndex = idx;
+        updateGallery();
+      });
+    });
+    updateGallery();
+  }
+
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.style.opacity = '1';
+        e.target.style.transform = 'translateY(0)';
+      }
+    });
+  }, { threshold: 0.1 });
+
+  document.querySelectorAll('.service-card, .location-card, .doctor-feat').forEach(el => {
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(24px)';
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    observer.observe(el);
+  });
+</script>
+</body>
+</html>
